@@ -1,0 +1,3153 @@
+{
+  "set": "S18_Enchanted_Wilds_Full_65",
+  "avatar_origins": [
+    "Blackthorn",
+    "Blossom",
+    "Coven",
+    "Elderwood",
+    "Fae",
+    "Inferno",
+    "Lunar",
+    "Primal",
+    "Solar"
+  ],
+  "pool_sizes": {
+    "1": 30,
+    "2": 25,
+    "3": 18,
+    "4": 10,
+    "5": 9
+  },
+  "xp_to_level": {
+    "2": 2,
+    "3": 6,
+    "4": 10,
+    "5": 20,
+    "6": 36,
+    "7": 48,
+    "8": 76,
+    "9": 84
+  },
+  "shop_odds": {
+    "1": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "2": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "3": [
+      0.75,
+      0.25,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "4": [
+      0.55,
+      0.3,
+      0.15,
+      0.0,
+      0.0
+    ],
+    "5": [
+      0.45,
+      0.33,
+      0.2,
+      0.02,
+      0.0
+    ],
+    "6": [
+      0.3,
+      0.4,
+      0.25,
+      0.05,
+      0.0
+    ],
+    "7": [
+      0.19,
+      0.3,
+      0.4,
+      0.1,
+      0.01
+    ],
+    "8": [
+      0.17,
+      0.24,
+      0.32,
+      0.24,
+      0.03
+    ],
+    "9": [
+      0.15,
+      0.18,
+      0.25,
+      0.3,
+      0.12
+    ],
+    "10": [
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.25
+    ]
+  },
+  "champions": [
+    {
+      "id": "akali",
+      "name": "阿卡莉",
+      "cost": 1,
+      "traits": [
+        "Inferno",
+        "Adaptor",
+        "Ravager"
+      ],
+      "hp": 650,
+      "ad": 56,
+      "ap": 100,
+      "armor": 36,
+      "mr": 36,
+      "as": 0.72,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 200,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "camille",
+      "name": "卡蜜兒",
+      "cost": 1,
+      "traits": [
+        "Coven",
+        "Ravager"
+      ],
+      "hp": 650,
+      "ad": 56,
+      "ap": 100,
+      "armor": 36,
+      "mr": 36,
+      "as": 0.72,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 200,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "cinderling",
+      "name": "樹精",
+      "cost": 1,
+      "traits": [
+        "Riftbeast",
+        "Hunter"
+      ],
+      "hp": 530,
+      "ad": 56,
+      "ap": 100,
+      "armor": 22,
+      "mr": 22,
+      "as": 0.78,
+      "range": 4,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 175,
+      "skill_radius": 1,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "karma",
+      "name": "卡瑪",
+      "cost": 1,
+      "traits": [
+        "Blossom",
+        "Spellweaver"
+      ],
+      "hp": 530,
+      "ad": 44,
+      "ap": 100,
+      "armor": 22,
+      "mr": 22,
+      "as": 0.72,
+      "range": 4,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 195,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "kobuko",
+      "name": "柯布柯",
+      "cost": 1,
+      "traits": [
+        "Sprykin",
+        "Brawler"
+      ],
+      "hp": 720,
+      "ad": 48,
+      "ap": 100,
+      "armor": 44,
+      "mr": 44,
+      "as": 0.6,
+      "range": 1,
+      "max_mana": 80,
+      "start_mana": 25,
+      "skill_type": "shield",
+      "skill_power": 260,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "leona",
+      "name": "雷歐娜",
+      "cost": 1,
+      "traits": [
+        "Solar",
+        "Defender"
+      ],
+      "hp": 720,
+      "ad": 48,
+      "ap": 100,
+      "armor": 44,
+      "mr": 44,
+      "as": 0.6,
+      "range": 1,
+      "max_mana": 80,
+      "start_mana": 25,
+      "skill_type": "shield",
+      "skill_power": 260,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "ornn",
+      "name": "鄂爾",
+      "cost": 1,
+      "traits": [
+        "Elderwood",
+        "Defender"
+      ],
+      "hp": 740,
+      "ad": 50,
+      "ap": 100,
+      "armor": 45,
+      "mr": 45,
+      "as": 0.6,
+      "range": 1,
+      "max_mana": 85,
+      "start_mana": 30,
+      "skill_type": "stun_damage",
+      "skill_power": 165,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "pebbles",
+      "name": "小石子",
+      "cost": 1,
+      "traits": [
+        "Riftbeast",
+        "Invoker"
+      ],
+      "hp": 530,
+      "ad": 44,
+      "ap": 100,
+      "armor": 22,
+      "mr": 22,
+      "as": 0.72,
+      "range": 4,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 195,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "rakan",
+      "name": "銳空",
+      "cost": 1,
+      "traits": [
+        "Fae",
+        "Juggernaut",
+        "Vanguard"
+      ],
+      "hp": 720,
+      "ad": 48,
+      "ap": 100,
+      "armor": 44,
+      "mr": 44,
+      "as": 0.6,
+      "range": 1,
+      "max_mana": 80,
+      "start_mana": 25,
+      "skill_type": "shield",
+      "skill_power": 260,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "reksai",
+      "name": "雷珂煞",
+      "cost": 1,
+      "traits": [
+        "Blackthorn",
+        "Brawler"
+      ],
+      "hp": 650,
+      "ad": 56,
+      "ap": 100,
+      "armor": 36,
+      "mr": 36,
+      "as": 0.72,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 200,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "varus",
+      "name": "法洛士",
+      "cost": 1,
+      "traits": [
+        "Inferno",
+        "Rapidfire"
+      ],
+      "hp": 530,
+      "ad": 56,
+      "ap": 100,
+      "armor": 22,
+      "mr": 22,
+      "as": 0.78,
+      "range": 4,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 175,
+      "skill_radius": 1,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "veigar",
+      "name": "維迦",
+      "cost": 1,
+      "traits": [
+        "Blackthorn",
+        "Sprykin",
+        "Spellweaver"
+      ],
+      "hp": 520,
+      "ad": 44,
+      "ap": 100,
+      "armor": 22,
+      "mr": 22,
+      "as": 0.72,
+      "range": 4,
+      "max_mana": 50,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 225,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "xayah",
+      "name": "剎雅",
+      "cost": 1,
+      "traits": [
+        "Elderwood",
+        "Fae",
+        "Rapidfire"
+      ],
+      "hp": 530,
+      "ad": 56,
+      "ap": 100,
+      "armor": 22,
+      "mr": 22,
+      "as": 0.78,
+      "range": 4,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 175,
+      "skill_radius": 1,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "yorick",
+      "name": "約瑞科",
+      "cost": 1,
+      "traits": [
+        "Blossom",
+        "Juggernaut",
+        "Summoner"
+      ],
+      "hp": 720,
+      "ad": 48,
+      "ap": 100,
+      "armor": 44,
+      "mr": 44,
+      "as": 0.6,
+      "range": 1,
+      "max_mana": 80,
+      "start_mana": 25,
+      "skill_type": "shield",
+      "skill_power": 260,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "alistar",
+      "name": "亞歷斯塔",
+      "cost": 2,
+      "traits": [
+        "Elderwood",
+        "Brawler"
+      ],
+      "hp": 873,
+      "ad": 56,
+      "ap": 100,
+      "armor": 50,
+      "mr": 50,
+      "as": 0.63,
+      "range": 1,
+      "max_mana": 85,
+      "start_mana": 30,
+      "skill_type": "stun_damage",
+      "skill_power": 198,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "caitlyn",
+      "name": "凱特琳",
+      "cost": 2,
+      "traits": [
+        "Coven",
+        "Hunter"
+      ],
+      "hp": 614,
+      "ad": 63,
+      "ap": 100,
+      "armor": 25,
+      "mr": 25,
+      "as": 0.81,
+      "range": 5,
+      "max_mana": 50,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 270,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "elise",
+      "name": "伊莉絲",
+      "cost": 2,
+      "traits": [
+        "Coven",
+        "Vanguard"
+      ],
+      "hp": 873,
+      "ad": 56,
+      "ap": 100,
+      "armor": 50,
+      "mr": 50,
+      "as": 0.63,
+      "range": 1,
+      "max_mana": 85,
+      "start_mana": 30,
+      "skill_type": "stun_damage",
+      "skill_power": 198,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "gromp",
+      "name": "啾吉",
+      "cost": 2,
+      "traits": [
+        "Riftbeast",
+        "Adaptor"
+      ],
+      "hp": 850,
+      "ad": 54,
+      "ap": 100,
+      "armor": 49,
+      "mr": 49,
+      "as": 0.63,
+      "range": 1,
+      "max_mana": 80,
+      "start_mana": 25,
+      "skill_type": "shield",
+      "skill_power": 312,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "kayle",
+      "name": "凱爾",
+      "cost": 2,
+      "traits": [
+        "Solar",
+        "Rapidfire"
+      ],
+      "hp": 625,
+      "ad": 63,
+      "ap": 100,
+      "armor": 25,
+      "mr": 25,
+      "as": 0.81,
+      "range": 4,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 210,
+      "skill_radius": 1,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "leblanc",
+      "name": "勒布朗",
+      "cost": 2,
+      "traits": [
+        "Elderwood",
+        "Spellweaver"
+      ],
+      "hp": 625,
+      "ad": 49,
+      "ap": 100,
+      "armor": 25,
+      "mr": 25,
+      "as": 0.75,
+      "range": 4,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 234,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "murkwolf",
+      "name": "魔狼",
+      "cost": 2,
+      "traits": [
+        "Riftbeast",
+        "Ravager"
+      ],
+      "hp": 767,
+      "ad": 63,
+      "ap": 100,
+      "armor": 40,
+      "mr": 40,
+      "as": 0.75,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 240,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "scuttlecrab",
+      "name": "河蟹",
+      "cost": 2,
+      "traits": [
+        "Riftbeast",
+        "Juggernaut"
+      ],
+      "hp": 850,
+      "ad": 54,
+      "ap": 100,
+      "armor": 49,
+      "mr": 49,
+      "as": 0.63,
+      "range": 1,
+      "max_mana": 80,
+      "start_mana": 25,
+      "skill_type": "shield",
+      "skill_power": 312,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "sejuani",
+      "name": "史瓦妮",
+      "cost": 2,
+      "traits": [
+        "Solar",
+        "Juggernaut"
+      ],
+      "hp": 873,
+      "ad": 56,
+      "ap": 100,
+      "armor": 50,
+      "mr": 50,
+      "as": 0.63,
+      "range": 1,
+      "max_mana": 85,
+      "start_mana": 30,
+      "skill_type": "stun_damage",
+      "skill_power": 198,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "shen",
+      "name": "慎",
+      "cost": 2,
+      "traits": [
+        "Inferno",
+        "Defender"
+      ],
+      "hp": 850,
+      "ad": 54,
+      "ap": 100,
+      "armor": 49,
+      "mr": 49,
+      "as": 0.63,
+      "range": 1,
+      "max_mana": 80,
+      "start_mana": 25,
+      "skill_type": "shield",
+      "skill_power": 312,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "teemo",
+      "name": "提摩",
+      "cost": 2,
+      "traits": [
+        "Sprykin",
+        "Invoker"
+      ],
+      "hp": 625,
+      "ad": 49,
+      "ap": 100,
+      "armor": 25,
+      "mr": 25,
+      "as": 0.75,
+      "range": 4,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 234,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "warwick",
+      "name": "沃維克",
+      "cost": 2,
+      "traits": [
+        "Blackthorn",
+        "Ravager"
+      ],
+      "hp": 767,
+      "ad": 63,
+      "ap": 100,
+      "armor": 40,
+      "mr": 40,
+      "as": 0.75,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 240,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "yunara",
+      "name": "尤娜拉",
+      "cost": 2,
+      "traits": [
+        "Blossom",
+        "Executioner"
+      ],
+      "hp": 625,
+      "ad": 63,
+      "ap": 100,
+      "armor": 25,
+      "mr": 25,
+      "as": 0.81,
+      "range": 4,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 210,
+      "skill_radius": 1,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "azir",
+      "name": "阿祈爾",
+      "cost": 3,
+      "traits": [
+        "Blackthorn",
+        "Executioner",
+        "Summoner"
+      ],
+      "hp": 721,
+      "ad": 55,
+      "ap": 100,
+      "armor": 28,
+      "mr": 28,
+      "as": 0.78,
+      "range": 4,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 277,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "cassiopeia",
+      "name": "卡莎碧雅",
+      "cost": 3,
+      "traits": [
+        "Coven",
+        "Spellweaver"
+      ],
+      "hp": 707,
+      "ad": 55,
+      "ap": 100,
+      "armor": 28,
+      "mr": 28,
+      "as": 0.78,
+      "range": 4,
+      "max_mana": 50,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 320,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "diana",
+      "name": "黛安娜",
+      "cost": 3,
+      "traits": [
+        "Lunar",
+        "Ravager",
+        "Vanguard"
+      ],
+      "hp": 979,
+      "ad": 60,
+      "ap": 100,
+      "armor": 55,
+      "mr": 55,
+      "as": 0.66,
+      "range": 1,
+      "max_mana": 80,
+      "start_mana": 25,
+      "skill_type": "shield",
+      "skill_power": 369,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "fiddlesticks",
+      "name": "費德提克",
+      "cost": 3,
+      "traits": [
+        "Flora Fatalis",
+        "Defender",
+        "Spellweaver"
+      ],
+      "hp": 1006,
+      "ad": 62,
+      "ap": 100,
+      "armor": 56,
+      "mr": 56,
+      "as": 0.66,
+      "range": 1,
+      "max_mana": 85,
+      "start_mana": 30,
+      "skill_type": "stun_damage",
+      "skill_power": 234,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "hecarim",
+      "name": "赫克林",
+      "cost": 3,
+      "traits": [
+        "Elderwood",
+        "Vanguard"
+      ],
+      "hp": 884,
+      "ad": 70,
+      "ap": 100,
+      "armor": 45,
+      "mr": 45,
+      "as": 0.78,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 284,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "khazix",
+      "name": "卡力斯",
+      "cost": 3,
+      "traits": [
+        "Rival"
+      ],
+      "hp": 884,
+      "ad": 70,
+      "ap": 100,
+      "armor": 45,
+      "mr": 45,
+      "as": 0.78,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 284,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "kogmaw",
+      "name": "寇格魔",
+      "cost": 3,
+      "traits": [
+        "Caustic",
+        "Adaptor",
+        "Invoker"
+      ],
+      "hp": 707,
+      "ad": 55,
+      "ap": 100,
+      "armor": 28,
+      "mr": 28,
+      "as": 0.78,
+      "range": 4,
+      "max_mana": 50,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 320,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "krug",
+      "name": "石怪",
+      "cost": 3,
+      "traits": [
+        "Riftbeast",
+        "Brawler"
+      ],
+      "hp": 1006,
+      "ad": 62,
+      "ap": 100,
+      "armor": 56,
+      "mr": 56,
+      "as": 0.66,
+      "range": 1,
+      "max_mana": 85,
+      "start_mana": 30,
+      "skill_type": "stun_damage",
+      "skill_power": 234,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "mama_beak",
+      "name": "巨喙鳥媽媽",
+      "cost": 3,
+      "traits": [
+        "Riftbeast",
+        "Summoner",
+        "Rapidfire"
+      ],
+      "hp": 721,
+      "ad": 70,
+      "ap": 100,
+      "armor": 28,
+      "mr": 28,
+      "as": 0.84,
+      "range": 4,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 248,
+      "skill_radius": 1,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "masteryi",
+      "name": "易大師",
+      "cost": 3,
+      "traits": [
+        "Blossom",
+        "Adaptor"
+      ],
+      "hp": 884,
+      "ad": 70,
+      "ap": 100,
+      "armor": 45,
+      "mr": 45,
+      "as": 0.78,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 284,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "rammus",
+      "name": "拉姆斯",
+      "cost": 3,
+      "traits": [
+        "Sprykin",
+        "Defender"
+      ],
+      "hp": 1006,
+      "ad": 62,
+      "ap": 100,
+      "armor": 56,
+      "mr": 56,
+      "as": 0.66,
+      "range": 1,
+      "max_mana": 85,
+      "start_mana": 30,
+      "skill_type": "stun_damage",
+      "skill_power": 234,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "rengar",
+      "name": "雷葛爾",
+      "cost": 3,
+      "traits": [
+        "Rival"
+      ],
+      "hp": 884,
+      "ad": 70,
+      "ap": 100,
+      "armor": 45,
+      "mr": 45,
+      "as": 0.78,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 284,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "tristana",
+      "name": "崔絲塔娜",
+      "cost": 3,
+      "traits": [
+        "Fae",
+        "Sprykin",
+        "Hunter"
+      ],
+      "hp": 721,
+      "ad": 70,
+      "ap": 100,
+      "armor": 28,
+      "mr": 28,
+      "as": 0.84,
+      "range": 4,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 248,
+      "skill_radius": 1,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "vi",
+      "name": "菲艾",
+      "cost": 3,
+      "traits": [
+        "Primal",
+        "Juggernaut"
+      ],
+      "hp": 884,
+      "ad": 70,
+      "ap": 100,
+      "armor": 45,
+      "mr": 45,
+      "as": 0.78,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 284,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "ahri",
+      "name": "阿璃",
+      "cost": 4,
+      "traits": [
+        "Blossom",
+        "Spellweaver"
+      ],
+      "hp": 859,
+      "ad": 62,
+      "ap": 100,
+      "armor": 31,
+      "mr": 31,
+      "as": 0.81,
+      "range": 4,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 341,
+      "skill_radius": 2,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "amumu",
+      "name": "阿姆姆",
+      "cost": 4,
+      "traits": [
+        "Inferno",
+        "Juggernaut"
+      ],
+      "hp": 1199,
+      "ad": 71,
+      "ap": 100,
+      "armor": 63,
+      "mr": 63,
+      "as": 0.69,
+      "range": 1,
+      "max_mana": 85,
+      "start_mana": 30,
+      "skill_type": "stun_damage",
+      "skill_power": 289,
+      "skill_radius": 2,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "aphelios",
+      "name": "亞菲利歐",
+      "cost": 4,
+      "traits": [
+        "Lunar",
+        "Rapidfire"
+      ],
+      "hp": 859,
+      "ad": 80,
+      "ap": 100,
+      "armor": 31,
+      "mr": 31,
+      "as": 0.87,
+      "range": 4,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 306,
+      "skill_radius": 1,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "brambleback",
+      "name": "樹精長老",
+      "cost": 4,
+      "traits": [
+        "Riftbeast",
+        "Ravager"
+      ],
+      "hp": 1053,
+      "ad": 80,
+      "ap": 100,
+      "armor": 50,
+      "mr": 50,
+      "as": 0.81,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 350,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "ezreal",
+      "name": "伊澤瑞爾",
+      "cost": 4,
+      "traits": [
+        "Elderwood",
+        "Executioner"
+      ],
+      "hp": 859,
+      "ad": 80,
+      "ap": 100,
+      "armor": 31,
+      "mr": 31,
+      "as": 0.87,
+      "range": 4,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 306,
+      "skill_radius": 1,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "lillia",
+      "name": "莉莉亞",
+      "cost": 4,
+      "traits": [
+        "Fae",
+        "Defender"
+      ],
+      "hp": 1166,
+      "ad": 68,
+      "ap": 100,
+      "armor": 62,
+      "mr": 62,
+      "as": 0.69,
+      "range": 1,
+      "max_mana": 80,
+      "start_mana": 25,
+      "skill_type": "shield",
+      "skill_power": 455,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "malphite",
+      "name": "墨菲特",
+      "cost": 4,
+      "traits": [
+        "Blackthorn",
+        "Monolith"
+      ],
+      "hp": 1199,
+      "ad": 71,
+      "ap": 100,
+      "armor": 63,
+      "mr": 63,
+      "as": 0.69,
+      "range": 1,
+      "max_mana": 85,
+      "start_mana": 30,
+      "skill_type": "stun_damage",
+      "skill_power": 289,
+      "skill_radius": 2,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "morgana",
+      "name": "魔甘娜",
+      "cost": 4,
+      "traits": [
+        "Coven",
+        "Invoker"
+      ],
+      "hp": 859,
+      "ad": 62,
+      "ap": 100,
+      "armor": 31,
+      "mr": 31,
+      "as": 0.81,
+      "range": 4,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 341,
+      "skill_radius": 2,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "nidalee",
+      "name": "奈德麗",
+      "cost": 4,
+      "traits": [
+        "Primal",
+        "Adaptor"
+      ],
+      "hp": 1053,
+      "ad": 80,
+      "ap": 100,
+      "armor": 50,
+      "mr": 50,
+      "as": 0.81,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "damage",
+      "skill_power": 350,
+      "skill_radius": 0,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "sentinel",
+      "name": "遠古守望者",
+      "cost": 4,
+      "traits": [
+        "Riftbeast",
+        "Vanguard",
+        "Invoker"
+      ],
+      "hp": 1166,
+      "ad": 68,
+      "ap": 100,
+      "armor": 62,
+      "mr": 62,
+      "as": 0.69,
+      "range": 1,
+      "max_mana": 80,
+      "start_mana": 25,
+      "skill_type": "shield",
+      "skill_power": 455,
+      "skill_radius": 0,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "sett",
+      "name": "賽特",
+      "cost": 4,
+      "traits": [
+        "Blossom",
+        "Brawler"
+      ],
+      "hp": 1053,
+      "ad": 80,
+      "ap": 100,
+      "armor": 50,
+      "mr": 50,
+      "as": 0.81,
+      "range": 1,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 350,
+      "skill_radius": 1,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "sivir",
+      "name": "希維爾",
+      "cost": 4,
+      "traits": [
+        "Primal",
+        "Hunter"
+      ],
+      "hp": 859,
+      "ad": 80,
+      "ap": 100,
+      "armor": 31,
+      "mr": 31,
+      "as": 0.87,
+      "range": 4,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 306,
+      "skill_radius": 1,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "soraka",
+      "name": "索拉卡",
+      "cost": 4,
+      "traits": [
+        "Flora Fatalis",
+        "Executioner"
+      ],
+      "hp": 859,
+      "ad": 62,
+      "ap": 100,
+      "armor": 31,
+      "mr": 31,
+      "as": 0.81,
+      "range": 4,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 341,
+      "skill_radius": 1,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "zyra",
+      "name": "枷蘿",
+      "cost": 4,
+      "traits": [
+        "Thornmaiden",
+        "Summoner"
+      ],
+      "hp": 859,
+      "ad": 62,
+      "ap": 100,
+      "armor": 31,
+      "mr": 31,
+      "as": 0.81,
+      "range": 4,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 341,
+      "skill_radius": 2,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "alune",
+      "name": "亞盧妮",
+      "cost": 5,
+      "traits": [
+        "Attuned",
+        "Lunar",
+        "Spellweaver"
+      ],
+      "hp": 1018,
+      "ad": 71,
+      "ap": 100,
+      "armor": 34,
+      "mr": 34,
+      "as": 0.84,
+      "range": 4,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 439,
+      "skill_radius": 2,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "ashe",
+      "name": "艾希",
+      "cost": 5,
+      "traits": [
+        "Blossom",
+        "Hunter"
+      ],
+      "hp": 1018,
+      "ad": 91,
+      "ap": 100,
+      "armor": 34,
+      "mr": 34,
+      "as": 0.9,
+      "range": 5,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 394,
+      "skill_radius": 2,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "draven",
+      "name": "達瑞文",
+      "cost": 5,
+      "traits": [
+        "Bounty Seeker"
+      ],
+      "hp": 1018,
+      "ad": 91,
+      "ap": 100,
+      "armor": 34,
+      "mr": 34,
+      "as": 0.9,
+      "range": 4,
+      "max_mana": 60,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 394,
+      "skill_radius": 1,
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "elder_dragon",
+      "name": "遠古巨龍",
+      "cost": 5,
+      "traits": [
+        "Apex Predator",
+        "Riftbeast"
+      ],
+      "hp": 2250,
+      "ad": 115,
+      "ap": 100,
+      "armor": 75,
+      "mr": 75,
+      "as": 0.84,
+      "range": 2,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 439,
+      "skill_radius": 2,
+      "team_slots": 2,
+      "extra_trait_counts": {
+        "Riftbeast": 1
+      },
+      "skill_damage_type": "physical"
+    },
+    {
+      "id": "gnar",
+      "name": "吶兒",
+      "cost": 5,
+      "traits": [
+        "Elderwood",
+        "Sprykin",
+        "Brawler"
+      ],
+      "hp": 1421,
+      "ad": 81,
+      "ap": 100,
+      "armor": 70,
+      "mr": 70,
+      "as": 0.72,
+      "range": 1,
+      "max_mana": 85,
+      "start_mana": 30,
+      "skill_type": "stun_damage",
+      "skill_power": 371,
+      "skill_radius": 2,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "ivern",
+      "name": "埃爾文",
+      "cost": 5,
+      "traits": [
+        "Greenfather"
+      ],
+      "hp": 1382,
+      "ad": 78,
+      "ap": 100,
+      "armor": 68,
+      "mr": 68,
+      "as": 0.72,
+      "range": 1,
+      "max_mana": 80,
+      "start_mana": 25,
+      "skill_type": "shield",
+      "skill_power": 585,
+      "skill_radius": 2,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "kennen",
+      "name": "凱能",
+      "cost": 5,
+      "traits": [
+        "Inferno",
+        "Executioner"
+      ],
+      "hp": 1018,
+      "ad": 71,
+      "ap": 100,
+      "armor": 34,
+      "mr": 34,
+      "as": 0.84,
+      "range": 2,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 439,
+      "skill_radius": 2,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "lux",
+      "name": "拉克絲",
+      "cost": 5,
+      "traits": [
+        "Avatar"
+      ],
+      "hp": 1018,
+      "ad": 71,
+      "ap": 100,
+      "armor": 34,
+      "mr": 34,
+      "as": 0.84,
+      "range": 4,
+      "max_mana": 55,
+      "start_mana": 15,
+      "skill_type": "aoe_damage",
+      "skill_power": 439,
+      "skill_radius": 2,
+      "is_avatar": true,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "maokai",
+      "name": "茂凱",
+      "cost": 5,
+      "traits": [
+        "Old Growth",
+        "Juggernaut"
+      ],
+      "hp": 1421,
+      "ad": 81,
+      "ap": 100,
+      "armor": 70,
+      "mr": 70,
+      "as": 0.72,
+      "range": 1,
+      "max_mana": 85,
+      "start_mana": 30,
+      "skill_type": "stun_damage",
+      "skill_power": 371,
+      "skill_radius": 2,
+      "skill_damage_type": "magic"
+    },
+    {
+      "id": "taric",
+      "name": "塔里克",
+      "cost": 5,
+      "traits": [
+        "Emerald Aspect",
+        "Vanguard"
+      ],
+      "hp": 1382,
+      "ad": 78,
+      "ap": 100,
+      "armor": 68,
+      "mr": 68,
+      "as": 0.72,
+      "range": 1,
+      "max_mana": 80,
+      "start_mana": 25,
+      "skill_type": "shield",
+      "skill_power": 585,
+      "skill_radius": 2,
+      "skill_damage_type": "magic"
+    }
+  ],
+  "traits": {
+    "Adaptor": {
+      "breakpoints": [
+        2,
+        3,
+        4
+      ],
+      "bonus": {
+        "ad": [
+          18,
+          34,
+          58
+        ],
+        "ap": [
+          18,
+          34,
+          58
+        ]
+      },
+      "name_zh": "幻化者"
+    },
+    "Blackthorn": {
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "bonus": {
+        "hp": [
+          140,
+          300,
+          560
+        ],
+        "ad": [
+          15,
+          35,
+          65
+        ]
+      },
+      "name_zh": "黑荊棘"
+    },
+    "Blossom": {
+      "breakpoints": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "bonus": {
+        "ad": [
+          12,
+          30,
+          55,
+          65,
+          100
+        ],
+        "ap": [
+          12,
+          30,
+          55,
+          65,
+          100
+        ],
+        "hp": [
+          100,
+          150,
+          220,
+          300,
+          500
+        ]
+      },
+      "name_zh": "盛放繁花"
+    },
+    "Brawler": {
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "bonus": {
+        "hp": [
+          200,
+          450,
+          820
+        ]
+      },
+      "name_zh": "武鬥家"
+    },
+    "Coven": {
+      "breakpoints": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "bonus": {
+        "ap": [
+          20,
+          35,
+          55,
+          95
+        ]
+      },
+      "name_zh": "女巫"
+    },
+    "Defender": {
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "bonus": {
+        "armor": [
+          25,
+          55,
+          95
+        ],
+        "mr": [
+          25,
+          55,
+          95
+        ]
+      },
+      "name_zh": "捍衛者"
+    },
+    "Elderwood": {
+      "breakpoints": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "bonus": {
+        "armor": [
+          20,
+          40,
+          65,
+          90,
+          130
+        ],
+        "mr": [
+          20,
+          40,
+          65,
+          90,
+          130
+        ],
+        "hp": [
+          120,
+          240,
+          420,
+          620,
+          950
+        ]
+      },
+      "name_zh": "神木精靈"
+    },
+    "Executioner": {
+      "breakpoints": [
+        2,
+        3,
+        4
+      ],
+      "bonus": {
+        "crit_chance": [
+          0.2,
+          0.35,
+          0.55
+        ],
+        "ad": [
+          10,
+          22,
+          40
+        ]
+      },
+      "name_zh": "處刑者"
+    },
+    "Fae": {
+      "breakpoints": [
+        2,
+        4
+      ],
+      "bonus": {
+        "ap": [
+          18,
+          42
+        ],
+        "ad": [
+          15,
+          35
+        ],
+        "hp": [
+          120,
+          280
+        ]
+      },
+      "name_zh": "妖精"
+    },
+    "Flora Fatalis": {
+      "breakpoints": [
+        1,
+        2
+      ],
+      "bonus": {
+        "mana_per_sec": [
+          3,
+          7
+        ],
+        "ap": [
+          12,
+          28
+        ]
+      },
+      "name_zh": "絕命花華"
+    },
+    "Hunter": {
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "bonus": {
+        "ad": [
+          20,
+          36,
+          55,
+          80
+        ]
+      },
+      "name_zh": "獵手"
+    },
+    "Inferno": {
+      "breakpoints": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "bonus": {
+        "ap": [
+          15,
+          30,
+          55,
+          90
+        ]
+      },
+      "name_zh": "地獄火使者"
+    },
+    "Invoker": {
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "bonus": {
+        "mana_per_sec": [
+          3,
+          6,
+          10,
+          15
+        ]
+      },
+      "name_zh": "神諭者"
+    },
+    "Juggernaut": {
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "bonus": {
+        "armor": [
+          22,
+          48,
+          82
+        ],
+        "hp": [
+          140,
+          300,
+          520
+        ]
+      },
+      "name_zh": "重裝戰士"
+    },
+    "Lunar": {
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "bonus": {
+        "ap": [
+          18,
+          35,
+          55,
+          85
+        ],
+        "as_pct": [
+          0.12,
+          0.24,
+          0.38,
+          0.55
+        ]
+      },
+      "name_zh": "月華"
+    },
+    "Primal": {
+      "breakpoints": [
+        2,
+        4
+      ],
+      "bonus": {
+        "ad": [
+          20,
+          45
+        ],
+        "hp": [
+          150,
+          340
+        ]
+      },
+      "name_zh": "野性"
+    },
+    "Rapidfire": {
+      "breakpoints": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "bonus": {
+        "as_pct": [
+          0.15,
+          0.3,
+          0.5,
+          0.75
+        ]
+      },
+      "name_zh": "瞬射"
+    },
+    "Ravager": {
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "bonus": {
+        "ad": [
+          18,
+          38,
+          68
+        ],
+        "hp": [
+          100,
+          220,
+          400
+        ]
+      },
+      "name_zh": "劫掠者"
+    },
+    "Riftbeast": {
+      "breakpoints": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "bonus": {
+        "hp": [
+          180,
+          380,
+          700,
+          1200
+        ],
+        "ad": [
+          18,
+          38,
+          68,
+          120
+        ]
+      },
+      "name_zh": "峽谷巨獸"
+    },
+    "Rival": {
+      "breakpoints": [
+        1,
+        2
+      ],
+      "bonus": {
+        "ad": [
+          24,
+          48
+        ],
+        "as_pct": [
+          0.15,
+          0.3
+        ]
+      },
+      "name_zh": "仇敵"
+    },
+    "Solar": {
+      "breakpoints": [
+        3
+      ],
+      "bonus": {
+        "hp": [
+          260
+        ],
+        "ap": [
+          30
+        ]
+      },
+      "name_zh": "日輝"
+    },
+    "Spellweaver": {
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "bonus": {
+        "ap": [
+          22,
+          48,
+          85
+        ]
+      },
+      "name_zh": "術士"
+    },
+    "Sprykin": {
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "bonus": {
+        "hp": [
+          180,
+          380,
+          680
+        ],
+        "as_pct": [
+          0.18,
+          0.35,
+          0.58
+        ]
+      },
+      "name_zh": "百戰老兵"
+    },
+    "Summoner": {
+      "breakpoints": [
+        2,
+        3
+      ],
+      "bonus": {
+        "ap": [
+          22,
+          45
+        ],
+        "hp": [
+          160,
+          340
+        ]
+      },
+      "name_zh": "喚物大師"
+    },
+    "Vanguard": {
+      "breakpoints": [
+        2,
+        4,
+        6
+      ],
+      "bonus": {
+        "armor": [
+          28,
+          60,
+          100
+        ],
+        "hp": [
+          150,
+          320,
+          580
+        ]
+      },
+      "name_zh": "先鋒戰士"
+    },
+    "Apex Predator": {
+      "breakpoints": [
+        1
+      ],
+      "bonus": {
+        "hp": [
+          300
+        ],
+        "ad": [
+          25
+        ]
+      },
+      "name_zh": "頂級掠食者"
+    },
+    "Attuned": {
+      "breakpoints": [
+        1
+      ],
+      "bonus": {
+        "ap": [
+          25
+        ],
+        "armor": [
+          15
+        ]
+      },
+      "name_zh": "月相共鳴"
+    },
+    "Avatar": {
+      "breakpoints": [
+        1
+      ],
+      "bonus": {
+        "ap": [
+          20
+        ],
+        "mana_per_sec": [
+          3
+        ]
+      },
+      "name_zh": "聖靈使"
+    },
+    "Bounty Seeker": {
+      "breakpoints": [
+        1
+      ],
+      "bonus": {
+        "ad": [
+          30
+        ],
+        "as_pct": [
+          0.2
+        ]
+      },
+      "name_zh": "賞金獵手"
+    },
+    "Caustic": {
+      "breakpoints": [
+        1
+      ],
+      "bonus": {
+        "ap": [
+          20
+        ]
+      },
+      "name_zh": "腐蝕者"
+    },
+    "Emerald Aspect": {
+      "breakpoints": [
+        1
+      ],
+      "bonus": {
+        "armor": [
+          30
+        ],
+        "mr": [
+          30
+        ]
+      },
+      "name_zh": "翡翠化身"
+    },
+    "Greenfather": {
+      "breakpoints": [
+        1
+      ],
+      "bonus": {
+        "hp": [
+          250
+        ],
+        "ap": [
+          25
+        ]
+      },
+      "name_zh": "綠林"
+    },
+    "Monolith": {
+      "breakpoints": [
+        1
+      ],
+      "bonus": {
+        "armor": [
+          35
+        ],
+        "mr": [
+          35
+        ]
+      },
+      "name_zh": "巨岩"
+    },
+    "Old Growth": {
+      "breakpoints": [
+        1
+      ],
+      "bonus": {
+        "hp": [
+          320
+        ]
+      },
+      "name_zh": "原始林"
+    },
+    "Thornmaiden": {
+      "breakpoints": [
+        1
+      ],
+      "bonus": {
+        "ap": [
+          25
+        ],
+        "hp": [
+          180
+        ]
+      },
+      "name_zh": "荊棘淑女"
+    }
+  },
+  "items": {
+    "bf_sword": {
+      "type": "component",
+      "ad": 10,
+      "name_zh": "暴風之劍"
+    },
+    "recurve_bow": {
+      "type": "component",
+      "as": 0.1,
+      "name_zh": "反曲弓"
+    },
+    "needlessly_large_rod": {
+      "type": "component",
+      "ap": 10,
+      "name_zh": "巨型魔棒"
+    },
+    "tear": {
+      "type": "component",
+      "start_mana": 15,
+      "name_zh": "女神之淚"
+    },
+    "chain_vest": {
+      "type": "component",
+      "armor": 20,
+      "name_zh": "鎖子甲"
+    },
+    "negatron_cloak": {
+      "type": "component",
+      "mr": 20,
+      "name_zh": "負極斗篷"
+    },
+    "giant_belt": {
+      "type": "component",
+      "hp": 150,
+      "name_zh": "巨人腰帶"
+    },
+    "sparring_gloves": {
+      "type": "component",
+      "crit_chance": 0.2,
+      "name_zh": "格鬥手套"
+    },
+    "deathblade": {
+      "type": "completed",
+      "recipe": [
+        "bf_sword",
+        "bf_sword"
+      ],
+      "ad": 55,
+      "name_zh": "死神之刃"
+    },
+    "giant_slayer": {
+      "type": "completed",
+      "recipe": [
+        "bf_sword",
+        "recurve_bow"
+      ],
+      "ad": 25,
+      "ap": 20,
+      "as": 0.15,
+      "name_zh": "巨人殺手"
+    },
+    "hextech_gunblade": {
+      "type": "completed",
+      "recipe": [
+        "bf_sword",
+        "needlessly_large_rod"
+      ],
+      "ad": 20,
+      "ap": 25,
+      "hp": 150,
+      "name_zh": "海克斯科技槍刃"
+    },
+    "spear_of_shojin": {
+      "type": "completed",
+      "recipe": [
+        "bf_sword",
+        "tear"
+      ],
+      "ad": 20,
+      "ap": 20,
+      "start_mana": 20,
+      "name_zh": "精進之矛"
+    },
+    "edge_of_night": {
+      "type": "completed",
+      "recipe": [
+        "bf_sword",
+        "chain_vest"
+      ],
+      "ad": 15,
+      "armor": 25,
+      "as": 0.15,
+      "name_zh": "夜色緣界"
+    },
+    "bloodthirster": {
+      "type": "completed",
+      "recipe": [
+        "bf_sword",
+        "negatron_cloak"
+      ],
+      "ad": 20,
+      "mr": 25,
+      "hp": 200,
+      "name_zh": "嗜血者"
+    },
+    "steraks_gage": {
+      "type": "completed",
+      "recipe": [
+        "bf_sword",
+        "giant_belt"
+      ],
+      "ad": 25,
+      "hp": 300,
+      "name_zh": "史特拉克手套"
+    },
+    "infinity_edge": {
+      "type": "completed",
+      "recipe": [
+        "bf_sword",
+        "sparring_gloves"
+      ],
+      "ad": 35,
+      "crit_chance": 0.35,
+      "name_zh": "無盡之刃"
+    },
+    "red_buff": {
+      "type": "completed",
+      "recipe": [
+        "recurve_bow",
+        "recurve_bow"
+      ],
+      "as": 0.4,
+      "name_zh": "紅Buff"
+    },
+    "guinsoo": {
+      "type": "completed",
+      "recipe": [
+        "recurve_bow",
+        "needlessly_large_rod"
+      ],
+      "as": 0.25,
+      "ap": 15,
+      "name_zh": "鬼索的狂暴之刃"
+    },
+    "statikk_shiv": {
+      "type": "completed",
+      "recipe": [
+        "recurve_bow",
+        "tear"
+      ],
+      "as": 0.2,
+      "ap": 15,
+      "start_mana": 15,
+      "name_zh": "史提克彈簧刀"
+    },
+    "titans_resolve": {
+      "type": "completed",
+      "recipe": [
+        "recurve_bow",
+        "chain_vest"
+      ],
+      "as": 0.15,
+      "armor": 25,
+      "ad": 20,
+      "ap": 20,
+      "name_zh": "泰坦的決意"
+    },
+    "runaans_hurricane": {
+      "type": "completed",
+      "recipe": [
+        "recurve_bow",
+        "negatron_cloak"
+      ],
+      "ad": 25,
+      "as": 0.15,
+      "mr": 20,
+      "name_zh": "芮蘭的颶風"
+    },
+    "nashors_tooth": {
+      "type": "completed",
+      "recipe": [
+        "recurve_bow",
+        "giant_belt"
+      ],
+      "as": 0.25,
+      "ap": 25,
+      "hp": 150,
+      "name_zh": "納什之牙"
+    },
+    "last_whisper": {
+      "type": "completed",
+      "recipe": [
+        "recurve_bow",
+        "sparring_gloves"
+      ],
+      "ad": 20,
+      "as": 0.2,
+      "crit_chance": 0.2,
+      "name_zh": "最後耳語"
+    },
+    "rabadons_deathcap": {
+      "type": "completed",
+      "recipe": [
+        "needlessly_large_rod",
+        "needlessly_large_rod"
+      ],
+      "ap": 50,
+      "name_zh": "死亡之帽"
+    },
+    "archangels_staff": {
+      "type": "completed",
+      "recipe": [
+        "needlessly_large_rod",
+        "tear"
+      ],
+      "ap": 35,
+      "start_mana": 15,
+      "name_zh": "大天使之杖"
+    },
+    "crownguard": {
+      "type": "completed",
+      "recipe": [
+        "needlessly_large_rod",
+        "chain_vest"
+      ],
+      "ap": 25,
+      "armor": 25,
+      "hp": 250,
+      "name_zh": "皇冠守衛"
+    },
+    "ionic_spark": {
+      "type": "completed",
+      "recipe": [
+        "needlessly_large_rod",
+        "negatron_cloak"
+      ],
+      "ap": 20,
+      "mr": 30,
+      "hp": 150,
+      "name_zh": "離子星火"
+    },
+    "morellonomicon": {
+      "type": "completed",
+      "recipe": [
+        "needlessly_large_rod",
+        "giant_belt"
+      ],
+      "ap": 25,
+      "as": 0.1,
+      "hp": 200,
+      "name_zh": "黑魔禁書"
+    },
+    "jeweled_gauntlet": {
+      "type": "completed",
+      "recipe": [
+        "needlessly_large_rod",
+        "sparring_gloves"
+      ],
+      "ap": 35,
+      "crit_chance": 0.35,
+      "name_zh": "寶石手套"
+    },
+    "blue_buff": {
+      "type": "completed",
+      "recipe": [
+        "tear",
+        "tear"
+      ],
+      "start_mana": 30,
+      "ap": 20,
+      "ad": 15,
+      "name_zh": "藍Buff"
+    },
+    "protectors_vow": {
+      "type": "completed",
+      "recipe": [
+        "tear",
+        "chain_vest"
+      ],
+      "start_mana": 30,
+      "armor": 30,
+      "mr": 20,
+      "name_zh": "保衛者之誓"
+    },
+    "adaptive_helm": {
+      "type": "completed",
+      "recipe": [
+        "tear",
+        "negatron_cloak"
+      ],
+      "start_mana": 20,
+      "mr": 25,
+      "ap": 20,
+      "name_zh": "適性神盔"
+    },
+    "redemption": {
+      "type": "completed",
+      "recipe": [
+        "tear",
+        "giant_belt"
+      ],
+      "start_mana": 15,
+      "hp": 300,
+      "name_zh": "振奮盔甲"
+    },
+    "hand_of_justice": {
+      "type": "completed",
+      "recipe": [
+        "tear",
+        "sparring_gloves"
+      ],
+      "start_mana": 15,
+      "ad": 20,
+      "ap": 20,
+      "crit_chance": 0.2,
+      "name_zh": "正義手套"
+    },
+    "bramble_vest": {
+      "type": "completed",
+      "recipe": [
+        "chain_vest",
+        "chain_vest"
+      ],
+      "armor": 65,
+      "hp": 150,
+      "name_zh": "刺藤胸甲"
+    },
+    "gargoyle": {
+      "type": "completed",
+      "recipe": [
+        "chain_vest",
+        "negatron_cloak"
+      ],
+      "armor": 45,
+      "mr": 45,
+      "hp": 150,
+      "name_zh": "石像鬼磐核"
+    },
+    "sunfire_cape": {
+      "type": "completed",
+      "recipe": [
+        "chain_vest",
+        "giant_belt"
+      ],
+      "armor": 30,
+      "hp": 350,
+      "name_zh": "日炎斗篷"
+    },
+    "steadfast_heart": {
+      "type": "completed",
+      "recipe": [
+        "chain_vest",
+        "sparring_gloves"
+      ],
+      "armor": 30,
+      "hp": 250,
+      "crit_chance": 0.2,
+      "name_zh": "堅定之心"
+    },
+    "dragons_claw": {
+      "type": "completed",
+      "recipe": [
+        "negatron_cloak",
+        "negatron_cloak"
+      ],
+      "mr": 70,
+      "hp": 200,
+      "name_zh": "龍之爪"
+    },
+    "evenshroud": {
+      "type": "completed",
+      "recipe": [
+        "negatron_cloak",
+        "giant_belt"
+      ],
+      "mr": 30,
+      "hp": 300,
+      "name_zh": "均勻裂甲"
+    },
+    "quicksilver": {
+      "type": "completed",
+      "recipe": [
+        "negatron_cloak",
+        "sparring_gloves"
+      ],
+      "mr": 25,
+      "as": 0.3,
+      "crit_chance": 0.2,
+      "name_zh": "水銀兜帽"
+    },
+    "warmog": {
+      "type": "completed",
+      "recipe": [
+        "giant_belt",
+        "giant_belt"
+      ],
+      "hp": 650,
+      "name_zh": "狂徒鎧甲"
+    },
+    "guardbreaker": {
+      "type": "completed",
+      "recipe": [
+        "giant_belt",
+        "sparring_gloves"
+      ],
+      "hp": 200,
+      "ad": 15,
+      "ap": 15,
+      "crit_chance": 0.25,
+      "name_zh": "破防者"
+    },
+    "thieves_gloves": {
+      "type": "completed",
+      "recipe": [
+        "sparring_gloves",
+        "sparring_gloves"
+      ],
+      "hp": 200,
+      "ad": 20,
+      "ap": 20,
+      "crit_chance": 0.3,
+      "name_zh": "竊賊手套"
+    },
+    "blackthorn_emblem": {
+      "type": "emblem",
+      "grants_trait": "Blackthorn",
+      "hp": 150,
+      "name_zh": "黑荊棘徽章"
+    },
+    "blossom_emblem": {
+      "type": "emblem",
+      "grants_trait": "Blossom",
+      "hp": 150,
+      "name_zh": "盛放繁花徽章"
+    },
+    "coven_emblem": {
+      "type": "emblem",
+      "grants_trait": "Coven",
+      "hp": 150,
+      "name_zh": "女巫徽章"
+    },
+    "elderwood_emblem": {
+      "type": "emblem",
+      "grants_trait": "Elderwood",
+      "hp": 150,
+      "name_zh": "神木精靈徽章"
+    },
+    "fae_emblem": {
+      "type": "emblem",
+      "grants_trait": "Fae",
+      "hp": 150,
+      "name_zh": "妖精徽章"
+    },
+    "inferno_emblem": {
+      "type": "emblem",
+      "grants_trait": "Inferno",
+      "hp": 150,
+      "name_zh": "地獄火使者徽章"
+    },
+    "lunar_emblem": {
+      "type": "emblem",
+      "grants_trait": "Lunar",
+      "hp": 150,
+      "name_zh": "月華徽章"
+    },
+    "primal_emblem": {
+      "type": "emblem",
+      "grants_trait": "Primal",
+      "hp": 150,
+      "name_zh": "野性徽章"
+    },
+    "solar_emblem": {
+      "type": "emblem",
+      "grants_trait": "Solar",
+      "hp": 150,
+      "name_zh": "日輝徽章"
+    }
+  },
+  "augments": [
+    {
+      "id": "cognitive_tax",
+      "name": "認知稅",
+      "tier": "silver",
+      "effect": "gold_8_xp_1"
+    },
+    {
+      "id": "called_shot",
+      "name": "預言之擊",
+      "tier": "silver",
+      "effect": "streak_4_gold_4"
+    },
+    {
+      "id": "branching_out",
+      "name": "開枝散葉",
+      "tier": "silver",
+      "effect": "grant_random_emblem"
+    },
+    {
+      "id": "band_of_thieves_1",
+      "name": "竊賊幫派 I",
+      "tier": "silver",
+      "effect": "grant_thieves_gloves"
+    },
+    {
+      "id": "item_grab_bag",
+      "name": "道具禮包",
+      "tier": "silver",
+      "effect": "grant_2_components"
+    },
+    {
+      "id": "backup_bows",
+      "name": "備用反曲弓",
+      "tier": "silver",
+      "effect": "grant_bow"
+    },
+    {
+      "id": "carve_a_path",
+      "name": "披荊斬棘",
+      "tier": "silver",
+      "effect": "grant_bf"
+    },
+    {
+      "id": "combat_caster",
+      "name": "戰鬥施法者",
+      "tier": "silver",
+      "effect": "team_ap_15"
+    },
+    {
+      "id": "unified_resistance",
+      "name": "聯合抵禦",
+      "tier": "silver",
+      "effect": "team_hp_120"
+    },
+    {
+      "id": "boxing_lessons",
+      "name": "拳擊課",
+      "tier": "silver",
+      "effect": "team_hp_140"
+    },
+    {
+      "id": "champ_delivery_2",
+      "name": "英雄外送",
+      "tier": "silver",
+      "effect": "grant_3_cost2"
+    },
+    {
+      "id": "tiny_titans_silver",
+      "name": "代謝加速",
+      "tier": "silver",
+      "effect": "heal_hp_15"
+    },
+    {
+      "id": "rich_get_richer",
+      "name": "富者越富",
+      "tier": "gold",
+      "effect": "gold_12"
+    },
+    {
+      "id": "cognitive_tax_plus",
+      "name": "認知稅+",
+      "tier": "gold",
+      "effect": "gold_12_xp_3"
+    },
+    {
+      "id": "patient_study",
+      "name": "耐心學習",
+      "tier": "gold",
+      "effect": "xp_8"
+    },
+    {
+      "id": "cybernetic_bulk",
+      "name": "模控機械體魄",
+      "tier": "gold",
+      "effect": "team_hp_180"
+    },
+    {
+      "id": "blossom_crest",
+      "name": "盛放繁花紋章",
+      "tier": "gold",
+      "effect": "grant_blossom_emblem"
+    },
+    {
+      "id": "elderwood_crest",
+      "name": "神木精靈紋章",
+      "tier": "gold",
+      "effect": "grant_elderwood_emblem"
+    },
+    {
+      "id": "inferno_crest",
+      "name": "地獄火使者紋章",
+      "tier": "gold",
+      "effect": "grant_inferno_emblem"
+    },
+    {
+      "id": "coven_crest",
+      "name": "女巫紋章",
+      "tier": "gold",
+      "effect": "grant_coven_emblem"
+    },
+    {
+      "id": "blackthorn_crest",
+      "name": "黑荊棘紋章",
+      "tier": "gold",
+      "effect": "grant_blackthorn_emblem"
+    },
+    {
+      "id": "lunar_crest",
+      "name": "月華紋章",
+      "tier": "gold",
+      "effect": "grant_lunar_emblem"
+    },
+    {
+      "id": "barons_lair",
+      "name": "巴龍巢穴",
+      "tier": "gold",
+      "effect": "team_ad_18_ap_18"
+    },
+    {
+      "id": "champ_delivery_3",
+      "name": "英雄外送+",
+      "tier": "gold",
+      "effect": "grant_3_cost3"
+    },
+    {
+      "id": "master_of_all_origins",
+      "name": "萬象宗師",
+      "tier": "prismatic",
+      "effect": "grant_lux_shojin"
+    },
+    {
+      "id": "build_a_bud",
+      "name": "打造夥伴",
+      "tier": "prismatic",
+      "effect": "grant_3star_1cost_gold9"
+    },
+    {
+      "id": "belt_overflow",
+      "name": "腰帶滿溢",
+      "tier": "prismatic",
+      "effect": "grant_4_belts"
+    },
+    {
+      "id": "band_of_thieves_2",
+      "name": "竊賊幫派 II",
+      "tier": "prismatic",
+      "effect": "grant_2_thieves_gloves"
+    },
+    {
+      "id": "prismatic_ticket",
+      "name": "稜彩入場券",
+      "tier": "prismatic",
+      "effect": "free_reroll_5"
+    },
+    {
+      "id": "hedge_fund",
+      "name": "避險基金",
+      "tier": "prismatic",
+      "effect": "gold_22"
+    },
+    {
+      "id": "level_up",
+      "name": "升級！",
+      "tier": "prismatic",
+      "effect": "xp_16"
+    },
+    {
+      "id": "bronze_for_life_2",
+      "name": "銅級之命 II",
+      "tier": "prismatic",
+      "effect": "team_hp_280_ap_25"
+    },
+    {
+      "id": "bulky_buddies_3",
+      "name": "壯碩夥伴 III",
+      "tier": "prismatic",
+      "effect": "team_hp_360"
+    },
+    {
+      "id": "pumping_up_3",
+      "name": "越戰越勇 III",
+      "tier": "prismatic",
+      "effect": "team_as_25pct"
+    },
+    {
+      "id": "buried_treasures_3",
+      "name": "埋藏寶藏 III",
+      "tier": "prismatic",
+      "effect": "grant_3_components"
+    },
+    {
+      "id": "tiniest_titan_plus",
+      "name": "微小巨人+",
+      "tier": "prismatic",
+      "effect": "heal_hp_25_gold_8"
+    }
+  ],
+  "wisps": [
+    {
+      "id": "wisp_coin_flip",
+      "name": "擲硬幣",
+      "category": "gold_xp",
+      "cost": 0,
+      "min_stage": 2,
+      "effect": "gain_gold_2"
+    },
+    {
+      "id": "wisp_die_roll",
+      "name": "擲骰子",
+      "category": "gold_xp",
+      "cost": 2,
+      "min_stage": 2,
+      "effect": "die_roll_gold"
+    },
+    {
+      "id": "wisp_veteran",
+      "name": "老手",
+      "category": "gold_xp",
+      "cost": 2,
+      "min_stage": 2,
+      "effect": "gain_xp_6"
+    },
+    {
+      "id": "wisp_golden_bounty",
+      "name": "黃金神火",
+      "category": "gold_xp",
+      "cost": 1,
+      "min_stage": 3,
+      "effect": "gain_gold_4"
+    },
+    {
+      "id": "wisp_elder_wisdom",
+      "name": "蒼林智慧",
+      "category": "gold_xp",
+      "cost": 4,
+      "min_stage": 4,
+      "effect": "gain_xp_10"
+    },
+    {
+      "id": "wisp_jackpot",
+      "name": "祕境寶庫",
+      "category": "gold_xp",
+      "cost": 3,
+      "min_stage": 5,
+      "effect": "gain_gold_7"
+    },
+    {
+      "id": "wisp_iron_core",
+      "name": "鐵核心",
+      "category": "combat",
+      "cost": 1,
+      "min_stage": 2,
+      "effect": "round_hp_160"
+    },
+    {
+      "id": "wisp_backrow_star",
+      "name": "後排之星",
+      "category": "combat",
+      "cost": 1,
+      "min_stage": 2,
+      "effect": "round_as_15pct"
+    },
+    {
+      "id": "wisp_downpour",
+      "name": "毛毛雨",
+      "category": "combat",
+      "cost": 2,
+      "min_stage": 2,
+      "effect": "round_ap_20"
+    },
+    {
+      "id": "wisp_barrier",
+      "name": "護盾屏障",
+      "category": "combat",
+      "cost": 3,
+      "min_stage": 3,
+      "effect": "round_hp_260"
+    },
+    {
+      "id": "wisp_fury",
+      "name": "狂怒神火",
+      "category": "combat",
+      "cost": 3,
+      "min_stage": 3,
+      "effect": "round_as_25pct"
+    },
+    {
+      "id": "wisp_fellowship",
+      "name": "同袍之誼",
+      "category": "combat",
+      "cost": 3,
+      "min_stage": 4,
+      "effect": "round_hp_220_ap_20"
+    },
+    {
+      "id": "wisp_blaze",
+      "name": "烈焰蔓延",
+      "category": "combat",
+      "cost": 3,
+      "min_stage": 4,
+      "effect": "round_ap_35"
+    },
+    {
+      "id": "wisp_hand_of_baron",
+      "name": "巴龍之手",
+      "category": "combat",
+      "cost": 4,
+      "min_stage": 5,
+      "effect": "round_baron_buff"
+    },
+    {
+      "id": "wisp_titan_might",
+      "name": "泰坦之力",
+      "category": "combat",
+      "cost": 5,
+      "min_stage": 5,
+      "effect": "round_hp_400"
+    },
+    {
+      "id": "wisp_lost_travelers",
+      "name": "迷途旅人",
+      "category": "champion",
+      "cost": 3,
+      "min_stage": 2,
+      "effect": "grant_champ_2"
+    },
+    {
+      "id": "wisp_apprentice",
+      "name": "學徒",
+      "category": "champion",
+      "cost": 3,
+      "min_stage": 2,
+      "effect": "grant_2star_1cost"
+    },
+    {
+      "id": "wisp_journeyman",
+      "name": "熟手",
+      "category": "champion",
+      "cost": 6,
+      "min_stage": 2,
+      "effect": "grant_2star_2cost"
+    },
+    {
+      "id": "wisp_three_me",
+      "name": "三倍的我",
+      "category": "champion",
+      "cost": 10,
+      "min_stage": 3,
+      "effect": "grant_2star_3cost"
+    },
+    {
+      "id": "wisp_forest_guide",
+      "name": "森林嚮導",
+      "category": "champion",
+      "cost": 6,
+      "min_stage": 4,
+      "effect": "grant_champ_4"
+    },
+    {
+      "id": "wisp_big_guns",
+      "name": "重裝火力",
+      "category": "champion",
+      "cost": 8,
+      "min_stage": 4,
+      "effect": "grant_2_cost4"
+    },
+    {
+      "id": "wisp_smurfing",
+      "name": "降維打擊",
+      "category": "champion",
+      "cost": 6,
+      "min_stage": 5,
+      "effect": "grant_champ_5"
+    },
+    {
+      "id": "wisp_rivalry",
+      "name": "宿敵對決",
+      "category": "champion",
+      "cost": 3,
+      "min_stage": 2,
+      "effect": "grant_rival"
+    },
+    {
+      "id": "wisp_refresh",
+      "name": "重抽神火",
+      "category": "shop",
+      "cost": 1,
+      "min_stage": 2,
+      "effect": "free_reroll_2"
+    },
+    {
+      "id": "wisp_high_roller",
+      "name": "豪賭重抽",
+      "category": "shop",
+      "cost": 3,
+      "min_stage": 4,
+      "effect": "free_reroll_4"
+    },
+    {
+      "id": "wisp_starlight_shop",
+      "name": "星光商店",
+      "category": "shop",
+      "cost": 2,
+      "min_stage": 3,
+      "effect": "free_reroll_3"
+    },
+    {
+      "id": "wisp_component",
+      "name": "散件神火",
+      "category": "item",
+      "cost": 4,
+      "min_stage": 3,
+      "effect": "grant_component"
+    },
+    {
+      "id": "wisp_knick_knack",
+      "name": "百寶袋",
+      "category": "item",
+      "cost": 2,
+      "min_stage": 3,
+      "effect": "grant_component"
+    },
+    {
+      "id": "wisp_completed",
+      "name": "成裝神火",
+      "category": "item",
+      "cost": 8,
+      "min_stage": 5,
+      "effect": "grant_completed_item"
+    },
+    {
+      "id": "wisp_blood_pact",
+      "name": "風險契約",
+      "category": "risky",
+      "cost": 0,
+      "min_stage": 2,
+      "effect": "risky_hp5_gold6"
+    },
+    {
+      "id": "wisp_reckless_xp",
+      "name": "險境進修",
+      "category": "risky",
+      "cost": 0,
+      "min_stage": 3,
+      "effect": "risky_hp6_xp10"
+    },
+    {
+      "id": "wisp_all_in",
+      "name": "孤注一擲",
+      "category": "risky",
+      "cost": 0,
+      "min_stage": 4,
+      "effect": "risky_hp8_item"
+    },
+    {
+      "id": "wisp_minor_polymorph",
+      "name": "初級變形",
+      "category": "misc",
+      "cost": 0,
+      "min_stage": 2,
+      "effect": "minor_polymorph"
+    },
+    {
+      "id": "wisp_polymorph",
+      "name": "變形",
+      "category": "misc",
+      "cost": 1,
+      "min_stage": 3,
+      "effect": "polymorph"
+    },
+    {
+      "id": "wisp_major_polymorph",
+      "name": "高級變形",
+      "category": "misc",
+      "cost": 4,
+      "min_stage": 4,
+      "effect": "major_polymorph"
+    }
+  ]
+}

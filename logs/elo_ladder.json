@@ -1,0 +1,6 @@
+{
+  "ego_elo": 1200.0,
+  "bot_anchor_elo": 1000.0,
+  "expert_anchor_elo": 1500.0,
+  "snapshots": []
+}
