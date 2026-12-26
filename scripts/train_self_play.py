@@ -200,19 +200,25 @@ def main() -> None:
     cfg = ROOT / "data" / "s18" / "sample_config.json"
     ckpt_dir = ROOT / "checkpoints"
     ckpt_dir.mkdir(parents=True, exist_ok=True)
+    # Dedicated clean PFSP pool dir so subproc workers ONLY load promoted snapshots from THIS run!
+    pool_dir = ckpt_dir / "pfsp_pool"
+    pool_dir.mkdir(parents=True, exist_ok=True)
+    for old_z in pool_dir.glob("sp_iter_*.zip"):
+        old_z.unlink(missing_ok=True)
+
     log_path = Path(args.log_csv)
     log_path.parent.mkdir(parents=True, exist_ok=True)
     sp_rows: list[dict[str, float]] = []
 
     pool = OpponentPool(
-        checkpoint_dir=ckpt_dir,
+        checkpoint_dir=pool_dir,
         max_pool_size=args.pool_size,
-        bot_anchor_prob=0.70 if args.curriculum else 0.25,
-        expert_anchor_prob=0.05 if args.curriculum else 0.15,
+        bot_anchor_prob=0.85 if args.curriculum else 0.25,
+        expert_anchor_prob=0.00 if args.curriculum else 0.15,
         latest_prob=0.35,
         use_pfsp=True,
     )
-    env = make_vec_env(cfg, pool=pool, n_envs=args.n_envs, vec_mode=args.vec, ckpt_dir=ckpt_dir, base_seed=42)
+    env = make_vec_env(cfg, pool=pool, n_envs=args.n_envs, vec_mode=args.vec, ckpt_dir=pool_dir, base_seed=42)
 
     init_lr = args.lr if args.lr is not None else (5e-5 if args.init_model else 3e-4)
     min_lr = init_lr * 0.2
@@ -312,7 +318,7 @@ def main() -> None:
         # Rebuild SubprocVecEnv each generation so worker processes load newly promoted checkpoints
         if args.vec == "subproc" and args.n_envs > 1 and it > 1:
             env.close()
-            env = make_vec_env(cfg, pool=pool, n_envs=args.n_envs, vec_mode="subproc", ckpt_dir=ckpt_dir, base_seed=42 + it * 1000)
+            env = make_vec_env(cfg, pool=pool, n_envs=args.n_envs, vec_mode="subproc", ckpt_dir=pool_dir, base_seed=42 + it * 1000)
             model.set_env(env)
 
         print(
@@ -353,12 +359,14 @@ def main() -> None:
             consecutive_regressions = 0
 
         promoted = 0
-        if avg_p <= min(4.8, best_avg_place + 0.35) or (
-            avg_p <= best_avg_place + 0.50 and avg_pwr >= best_board_power + 3.0
+        if avg_p <= min(5.0, best_avg_place + 0.30) or (
+            avg_p <= best_avg_place + 0.45 and avg_pwr >= best_board_power + 3.0
         ):
-            pool.register_checkpoint(ckpt_path, deterministic=False)
+            pool_ckpt = pool_dir / ckpt_path.name
+            model.save(str(pool_ckpt))
+            pool.register_checkpoint(pool_ckpt, deterministic=False)
             promoted = 1
-            print(f"  -> Promoted {ckpt_path.name} into PFSP Pool (pool={len(pool.policy_snapshots)})")
+            print(f"  -> Promoted {pool_ckpt.name} into PFSP Pool (pool={len(pool.policy_snapshots)})")
         else:
             print(f"  -> Skipped pool promotion (Avg Place {avg_p:.2f} regressed vs best {best_avg_place:.2f})")
 
