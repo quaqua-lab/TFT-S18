@@ -66,16 +66,16 @@ class RewardShaper:
         reward = 0.0
 
         if self.cfg.use_dense_shaping:
-            cur_stars = sum(u.star for u in player.board.values()) + sum(
-                u.star for u in player.bench if u is not None
-            )
-            if cur_stars > prev_stars:
-                reward += self.cfg.star_up_bonus * (cur_stars - prev_stars)
+            # Count ONLY actual 2★/3★ star-ups (NEVER 1★ buys, which created a lossless buy-sell reward loop!)
+            all_units = list(player.board.values()) + [u for u in player.bench if u is not None]
+            cur_upgrades = sum(1 for u in all_units if u.star == 2) + 3 * sum(1 for u in all_units if u.star >= 3)
+            if cur_upgrades > prev_stars:
+                reward += self.cfg.star_up_bonus * (cur_upgrades - prev_stars)
 
-            # Potential-Based Shaping on board strength (zero bias on valid swap-out -> deploy-in)
+            # Strictly symmetric Potential-Based Shaping on board strength (mathematically zero-sum on cycles!)
             delta_pot = cur_board_potential - prev_board_potential
             if delta_pot != 0.0:
-                reward += self.cfg.board_potential_scale * max(-3.0, min(5.0, delta_pot))
+                reward += self.cfg.board_potential_scale * max(-4.0, min(4.0, delta_pot))
 
             if round_ended:
                 if empty_slots_at_end > 0:
@@ -97,7 +97,7 @@ class RewardShaper:
 
                 # Potential-based Board Power delta (anti-hacking: rewards genuine power upgrades only)
                 if self.cfg.round_power_delta_scale > 0.0 and prev_power_score > 0.0:
-                    dp = max(-15.0, min(20.0, cur_power_score - prev_power_score))
+                    dp = max(-15.0, min(15.0, cur_power_score - prev_power_score))
                     reward += self.cfg.round_power_delta_scale * dp
 
         if episode_done:

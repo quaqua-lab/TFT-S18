@@ -77,6 +77,7 @@ class TFTS18Env(gym.Env if _HAS_GYM else _FallbackEnv):  # type: ignore[misc]
         self._planning_actions_this_round = 0
         self._aug_rerolls_this_phase = 0
         self._last_power_score: float = 0.0
+        self._max_star_upgrades: int = 0
         self._last_power_detail: dict[str, float] = {'total': 0.0, 'roster': 0.0, 'combat_eff': 0.0, 'items': 0.0, 'synergy_econ': 0.0}
 
     def _init_opponents(self) -> dict[int, OpponentPolicy]:
@@ -107,6 +108,7 @@ class TFTS18Env(gym.Env if _HAS_GYM else _FallbackEnv):  # type: ignore[misc]
         self._planning_actions_this_round = 0
         self._aug_rerolls_this_phase = 0
         self._last_power_score = 0.0
+        self._max_star_upgrades = 0
         self._last_power_detail = {'total': 0.0, 'roster': 0.0, 'combat_eff': 0.0, 'items': 0.0, 'synergy_econ': 0.0}
         obs = self.encoder.encode(self.engine, self.agent_id)
         return obs, self._build_info()
@@ -141,9 +143,7 @@ class TFTS18Env(gym.Env if _HAS_GYM else _FallbackEnv):  # type: ignore[misc]
         prev_streak = p.streak
         prev_turn = self.engine.state.turn_count
         prev_stage = self.engine.state.stage
-        prev_stars = sum(u.star for u in p.board.values()) + sum(
-            u.star for u in p.bench if u is not None
-        )
+        prev_stars = self._max_star_upgrades
         prev_pot = self._board_potential(p)
 
         if self.engine.state.phase == Phase.PLANNING:
@@ -202,6 +202,10 @@ class TFTS18Env(gym.Env if _HAS_GYM else _FallbackEnv):  # type: ignore[misc]
             self._last_power_score = self._last_power_detail["total"]
         cur_power = self._last_power_score
 
+        all_u = list(p.board.values()) + [u for u in p.bench if u is not None]
+        cur_upgrades = sum(1 for u in all_u if u.star == 2) + 3 * sum(1 for u in all_u if u.star >= 3)
+        if cur_upgrades > self._max_star_upgrades:
+            self._max_star_upgrades = cur_upgrades
         cur_active_traits = self._count_active_traits(p) if p.alive else 0
         cur_pot = self._board_potential(p, active_traits=cur_active_traits) if p.alive else 0.0
         reward = self.reward_shaper.step_reward(
