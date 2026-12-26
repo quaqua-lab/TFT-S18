@@ -2,5 +2,20 @@
   "ego_elo": 1200.0,
   "bot_anchor_elo": 1000.0,
   "expert_anchor_elo": 1500.0,
-  "snapshots": []
+  "snapshots": [
+    {
+      "name": "sp_iter_014.zip",
+      "elo": 1200.0,
+      "games_vs_ego": 0,
+      "ego_win_rate": 50.0,
+      "pfsp_weight": 0.25
+    },
+    {
+      "name": "sp_iter_015.zip",
+      "elo": 1200.0,
+      "games_vs_ego": 0,
+      "ego_win_rate": 50.0,
+      "pfsp_weight": 0.25
+    }
+  ]
 }

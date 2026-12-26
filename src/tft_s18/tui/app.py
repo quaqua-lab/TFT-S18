@@ -433,9 +433,10 @@ class TFTTextualApp(App[None]):
         if not human.items:
             bag.mount(Static("(無備用裝備)"))
         else:
+            self._item_gen = getattr(self, "_item_gen", 0) + 1
             for idx, iid in enumerate(human.items[:8]):
                 cls = "item-btn item-selected" if self.selected_item_idx == idx else "item-btn"
-                bag.mount(Button(f"[{item_short_name(iid)}] {iid}", id=f"item-{idx}", classes=cls))
+                bag.mount(Button(f"[{item_short_name(iid)}] {iid}", id=f"item-{idx}-{self._item_gen}", classes=cls))
 
         for r in range(4):
             for c in range(7):
