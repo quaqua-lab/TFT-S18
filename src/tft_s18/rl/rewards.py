@@ -23,11 +23,11 @@ PLACEMENT_REWARDS = {
 @dataclass(slots=True)
 class RewardConfig:
     use_dense_shaping: bool = True
-    round_win_bonus: float = 0.35
-    hp_loss_penalty_scale: float = 0.025
-    interest_bonus_scale: float = 0.04
-    econ_50_bonus: float = 0.08
-    star_up_bonus: float = 0.30
+    round_win_bonus: float = 0.45
+    hp_loss_penalty_scale: float = 0.03
+    interest_bonus_scale: float = 0.012
+    econ_50_bonus: float = 0.02
+    star_up_bonus: float = 0.35
     trait_tier_bonus: float = 0.05
     board_potential_scale: float = 0.06
     empty_slot_end_penalty: float = 0.25
@@ -86,10 +86,12 @@ class RewardShaper:
                 hp_lost = max(0, prev_hp - player.hp)
                 reward -= self.cfg.hp_loss_penalty_scale * hp_lost
 
-                interest = EconomyRules.interest(player.gold)
-                reward += self.cfg.interest_bonus_scale * interest
-                if 2 <= stage <= 4 and player.gold >= 50:
-                    reward += self.cfg.econ_50_bonus
+                # Only reward 50g interest when healthy (HP >= 40) so PPO never hoards gold while bleeding out!
+                if player.hp >= 40:
+                    interest = EconomyRules.interest(player.gold)
+                    reward += self.cfg.interest_bonus_scale * interest
+                    if 2 <= stage <= 4 and player.gold >= 50:
+                        reward += self.cfg.econ_50_bonus
 
                 reward += self.cfg.trait_tier_bonus * min(8, active_traits)
 
